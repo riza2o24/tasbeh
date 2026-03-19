@@ -3,26 +3,39 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Tasbeh</title>
+  <title>Pro Tasbeh</title>
+
   <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500&display=swap" rel="stylesheet">
 </head>
 <body>
 
-<div class="container" id="login">
-  <h2>Ismingiz va yoshingiz</h2>
+<!-- LOGIN -->
+<div class="login" id="login">
+  <h2>Ism va yosh</h2>
   <input id="name" placeholder="Ism">
-  <input id="age" placeholder="Yosh" type="number">
+  <input id="age" type="number" placeholder="Yosh">
   <br>
   <button onclick="saveUser()">Boshlash</button>
 </div>
 
-<div class="container hidden" id="app">
-  <div class="time" id="time"></div>
-  <div class="info" id="info"></div>
+<!-- APP -->
+<div class="app hidden" id="app">
 
-  <div class="circle" id="tasbeh">0</div>
+  <div class="header">
+    <div class="user" onclick="editUser()" id="user"></div>
+    <div class="time" id="time"></div>
+    <div class="resetIcon" onclick="resetTasbeh()">⟳</div>
+  </div>
 
-  <button class="reset" onclick="resetTasbeh()">Yangilash</button>
+  <div class="center">
+    <div class="circle" id="tasbeh">0</div>
+  </div>
+
+  <div class="footer">
+    zikr davom etmoqda...
+  </div>
+
 </div>
 
 <script src="script.js"></script>
